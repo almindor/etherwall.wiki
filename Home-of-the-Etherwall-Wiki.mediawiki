@@ -1,0 +1,3 @@
+Welcome to the Etherwall wiki!
+
+Etherwall is a Ethereum Wallet, further information can be found on the [https://www.etherwall.com Etherwall Homepage].
