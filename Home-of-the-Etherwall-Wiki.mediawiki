@@ -1,3 +1,5 @@
 Welcome to the Etherwall wiki!
 
-Etherwall is a Ethereum Wallet, further information can be found on the [https://www.etherwall.com Etherwall Homepage].
+Etherwall is pure Ethereum Wallet which works as full node when downloading the Ethereum blockchain or as thin client consuming less space and power on your computer. Etherwall displays the transaction history for your ether accounts without having to create a wallet contract which is a real benefit compared to Ethereum Wallet or Mist. 
+
+Further information about Etherwall can be found on the [https://www.etherwall.com Etherwall Homepage].
