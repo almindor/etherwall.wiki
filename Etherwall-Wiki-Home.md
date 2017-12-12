@@ -12,4 +12,4 @@ Etherwall consists of [ew-node](https://github.com/almindor/ew-node) with base c
 
 ## Testing
 
-Each release of Etherwall should be tested according to [these guidelines]()
+Each release of Etherwall should be tested according to [these guidelines](https://github.com/almindor/etherwall/wiki/Testing-Guidelines)
