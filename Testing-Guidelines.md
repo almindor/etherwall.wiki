@@ -1,4 +1,4 @@
-# Testnet
+Copy this testing template and create a page named vX.Y.Z matching the release number. Point to that page from release description.
 
 ### Legend
 
